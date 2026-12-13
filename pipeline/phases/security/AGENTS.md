@@ -4,7 +4,9 @@ Independent security gate. FAIL-CLOSED. Runs at EVERY level (intra-phase and int
 
 ## Local skills
 - `requesting-code-review/` (from dev profile) — static scan patterns: secrets, eval/exec, shell=True, pickle.loads, f-string SQL, path traversal
+- `engineering-security-engineer/` — OWASP Top 10 decision rules, STRIDE/DREAD, authN/authZ architecture, secrets management, dependency scanning, CSP/headers, API security, supply-chain
 - `research/` — if a vulnerability class needs authoritative reference (CWE, OWASP), cite primary source
+- `static-file-permissions/` (from dev profile)
 
 ## Rules
 - Input: full diff of the artifact. Output: report on the issue — findings with file:line, verdict pass/fail.

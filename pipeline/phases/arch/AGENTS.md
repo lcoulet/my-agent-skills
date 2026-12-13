@@ -6,6 +6,9 @@ Produce the ADR.
 - `research/` — external facts a decision waits on: primary sources only, cited file in docs/research/
 - `lexicon/` — architecture vocabulary aligned with LEXICON.md
 - `review-software-architecture/` — self-review of the ADR BEFORE committing: coupling, cohesion, SOLID, API design, scalability, tech debt, ADR review. Fresh subagent, never the author.
+- `stride-threat-modeling/` — STRIDE per component (Spoofing, Tampering, Repudiation, Info Disclosure, DoS, Elevation of Privilege) + mitigations. Output: docs/threat-model.md committed with the ADR.
+- `dread-scoring/` — score each STRIDE threat (Damage, Reproducibility, Exploitability, Affected users, Discoverability); >7 critical = fix before release.
+- `threat-model-analyst/` (awesome-copilot, officiel) — diagrammes de flux de données (trust boundaries), orchestration incrémentale pour les gros systèmes.
 
 ## Rules
 - Input: committed docs/spec.md + docs/design.md.
