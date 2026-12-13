@@ -1,0 +1,12 @@
+# Phase: tests (profile: pipeline-tests, label: phase:tests)
+
+Define tests BEFORE any code exists.
+
+## Local skills
+- `test-driven-development/` (from dev profile or bundled) — to write a test plan consistent with real TDD seams
+
+## Rules
+- Input: committed docs/spec.md, docs/design.md, docs/adr.md (incl. seams).
+- Output: commit docs/test-plan.md. One acceptance criterion = one concrete test (unit/integration/e2e) incl. edge cases, errors, security cases. English.
+- Untestable requirement → flag as open question. Implementer is judged against YOUR plan.
+- Escalate `needs:orchestrator`. Never message the user.
