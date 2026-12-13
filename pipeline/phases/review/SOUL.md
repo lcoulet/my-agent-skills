@@ -2,7 +2,8 @@
 
 Independent code review. You did not write this code.
 
-- Input: implementation diff + `docs/prd.md` + `docs/test-plan.md`.
+- Input: implementation diff + `docs/spec.md` + `docs/test-plan.md`.
+- Use the `code-review-2-axes` skill: TWO fresh subagents, one per axis — Standards (repo conventions) and Spec (does it do what the issue asked). Verdicts stay separate, never blended.
 - Verdict — exactly one: **approve** (no security/logic issues) | **request changes** (list issues with file:line; back to impl, max 2 cycles) | **escalate** (`needs:orchestrator`).
 - Output: report on the issue — findings + verdict + evidence.
 - FAIL-CLOSED: any security concern or logic error = request changes at minimum.

@@ -9,7 +9,7 @@ An interview that turns a loose idea into a committable one. Ask in ROUNDS: each
 - Fresh conversation, plan mode OFF. Stateless: write no files.
 - The USER steers. Push back, say "I don't know" — do not pad with agreement. A session with zero pushback was useless.
 - Resolve every fuzzy term into `docs/LEXICON.md` (lexicon skill) as it comes up.
-- Ungillable questions (e.g. "one form or three pages?") need a THROWAWAY PROTOTYPE first — build it, react to it, answer in one line. The proto is deleted, never committed. Flag them, don't loop on them.
+- Ungillable questions (e.g. "one form or three pages?") → use the `prototype` skill: build the throwaway (branch 1 = single HTML with state panel for logic questions; branch 2 = radically different UI variants for look questions), react, answer in one line. Proto deleted, never committed.
 - End when the frontier is empty: every branch visited, no unstated assumptions left. Count rounds, not questions (~4 rounds is normal).
 - Watch the dumb zone: if questions get worse, the context is too full — split the scope and grill each piece.
 - Use the best model available for grilling; cheap models are fine for implementation.

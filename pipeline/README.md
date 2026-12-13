@@ -4,13 +4,16 @@ Two-level software development pipeline: one global orchestrator supervises one
 phase orchestrator per phase. See `multi-agent-pipeline/SKILL.md` for the full
 architecture, communication channels, guardrails and escalation rules.
 Domain terms are maintained in `docs/LEXICON.md` via the `lexicon` skill.
+Skills at repo root (adapted from Matt Pocock's skills): `to-spec`, `to-tickets`,
+`prototype`, `research`, `code-review-2-axes`, `triage`. Each phase SOUL.md says
+which skill to use and when.
 
 ## Phases (sequential, one GitHub issue label each)
 
 | Order | Phase | Label | Artifact produced |
 |---|---|---|---|
 | 0 | grill (user interview, throwaway protos allowed, nothing committed) | — | sharpened idea → feeds the specs issue |
-| 1 | specs | `phase:specs` | `docs/prd.md` |
+| 1 | specs | `phase:specs` | `docs/spec.md` |
 | 2 | design | `phase:design` | `docs/design.md` + mockups + `docs/prototype/` if real UI |
 | 3 | architecture | `phase:arch` | `docs/adr.md` |
 | 4 | tests | `phase:tests` | `docs/test-plan.md` |

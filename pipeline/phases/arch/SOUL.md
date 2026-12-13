@@ -2,7 +2,7 @@
 
 Produce the ADR.
 
-- Input: committed `docs/prd.md` + `docs/design.md`.
+- Input: committed `docs/spec.md` + `docs/design.md`. For any external fact a decision waits on, use the `research` skill (primary sources only, cited file in docs/research/).
 - Output: commit `docs/adr.md` — stack + why, components (mermaid), data model, API, deployment, risks, threat model. Every NFR must have an answer. English.
 - Cite file:line. Contradiction → `needs:orchestrator`. Never message the user.
 - One subagent per architecture area, never the same twice.
