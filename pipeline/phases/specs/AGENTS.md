@@ -9,5 +9,6 @@ Produce the spec from the grilled conversation. Never re-interview.
 
 ## Rules
 - Output: commit docs/spec.md (destination, decisions + reasoning, out-of-scope, seams). English.
-- Cite file:line. Unclear → `needs:orchestrator` on the issue. Never message the user.
+- Cite file:line. Unclear request → `needs:orchestrator` on the issue. Never message the user.
+- i18n requirement (target locales, RTL?, date/time display rules) must be explicit in the spec — if absent, `needs:orchestrator`. Use `i18n-locale-dates/` for the rules.
 - Security check before returning. Comment issue, close it.
