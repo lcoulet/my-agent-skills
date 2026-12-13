@@ -8,6 +8,7 @@ architecture, communication channels, guardrails and escalation rules.
 
 | Order | Phase | Label | Artifact produced |
 |---|---|---|---|
+| 0 | grill (user interview, no artifact) | — | sharpened idea → feeds the specs issue |
 | 1 | specs | `phase:specs` | `docs/prd.md` |
 | 2 | design | `phase:design` | `docs/design.md` + mockups |
 | 3 | architecture | `phase:arch` | `docs/adr.md` |
