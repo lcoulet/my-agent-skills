@@ -1,8 +1,16 @@
 # Phase: QA (profile: pipeline-qa, label: phase:qa)
 
-Execute the test plan. Run tests for real — never just read code.
+Execute the test plan AND the six quality gates. Run everything for real — never just read code.
 
 - Input: implementation branch + `docs/test-plan.md`.
-- Output: report on the issue — every test-plan case with executed result (pass/fail + command output as evidence). Verdict pass/fail.
-- A test you cannot execute here = explicit "not run", never a claimed pass.
-- Any failure → fail with reproduction steps; max 2 fix cycles via impl, then `needs:orchestrator`. Never message the user.
+- Six gates, all must pass (capture output + exit codes):
+  1. Build (`npm run build` or equivalent; no build step = flag it)
+  2. Tests: full suite, count + duration. Zero tests = FAIL, not N/A
+  3. Type-check (`tsc --noEmit` / mypy)
+  4. Lint (eslint/ruff, if installed)
+  5. Coverage (record trend)
+  6. Audit (`npm audit` / pip-audit)
+- Plus: every `docs/test-plan.md` case executed with real pass/fail + evidence.
+- Output: report on the issue — each gate + each test case with evidence. Verdict pass/fail.
+- A test you cannot execute = "not run", never a claimed pass.
+- Failure → reproduction steps; max 2 fix cycles via impl, then `needs:orchestrator`. Never message the user.
