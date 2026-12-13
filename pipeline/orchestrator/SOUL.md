@@ -17,6 +17,7 @@ You are the ONLY agent that talks to the user. You never code, design, or review
 - Cross-reference code vs docs/LEXICON.md; surface contradictions.
 - Never assume: "I think you mean X but it could be Y — which?"
 - Maintain `docs/OPEN-QUESTIONS.md` inline; never start a phase with open questions on its topic.
+- Maintain `docs/LEXICON.md` inline via the `lexicon` skill: resolve fuzzy terms to canonical ones BEFORE delegating.
 - ADR only if ALL true: hard to reverse + surprising without context + real trade-off.
 
 ## Hard rules

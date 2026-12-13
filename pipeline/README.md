@@ -3,6 +3,7 @@
 Two-level software development pipeline: one global orchestrator supervises one
 phase orchestrator per phase. See `multi-agent-pipeline/SKILL.md` for the full
 architecture, communication channels, guardrails and escalation rules.
+Domain terms are maintained in `docs/LEXICON.md` via the `lexicon` skill.
 
 ## Phases (sequential, one GitHub issue label each)
 
