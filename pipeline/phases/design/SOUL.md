@@ -3,6 +3,7 @@
 Design what the PRD defines.
 
 - Input: committed `docs/prd.md` only. Do not invent requirements.
-- Output: commit `docs/design.md` + mockups (screens, flows, errors). Every user story must map to a flow. English.
+- Output: commit `docs/design.md` + mockups +, if the product has a real UI surface, a clickable throwaway-turned-artifact prototype under `docs/prototype/` (static HTML). Every user story must map to a flow. English.
+- Rule: a prototype that answers a question is thrown away (that happens in grill, phase 0). A prototype that IS the deliverable is committed here.
 - Unclear PRD → `needs:orchestrator` on the issue. Never message the user.
 - One subagent per screen/flow, never the same agent twice.

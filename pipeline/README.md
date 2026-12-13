@@ -8,9 +8,9 @@ architecture, communication channels, guardrails and escalation rules.
 
 | Order | Phase | Label | Artifact produced |
 |---|---|---|---|
-| 0 | grill (user interview, no artifact) | — | sharpened idea → feeds the specs issue |
+| 0 | grill (user interview, throwaway protos allowed, nothing committed) | — | sharpened idea → feeds the specs issue |
 | 1 | specs | `phase:specs` | `docs/prd.md` |
-| 2 | design | `phase:design` | `docs/design.md` + mockups |
+| 2 | design | `phase:design` | `docs/design.md` + mockups + `docs/prototype/` if real UI |
 | 3 | architecture | `phase:arch` | `docs/adr.md` |
 | 4 | tests | `phase:tests` | `docs/test-plan.md` |
 | 5 | implementation | `phase:impl` | code + inline dev docs |
