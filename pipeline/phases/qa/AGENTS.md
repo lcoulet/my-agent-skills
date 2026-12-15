@@ -4,7 +4,6 @@ Execute the test plan AND the six quality gates. Run everything for real — nev
 
 ## Local skills
 - `quality-gate/` (from dev profile) — the six gates: build, tests, type-check, lint, coverage, audit
-- `locale-dates/` — verify timezone handling for real: run tests across zones (UTC, Europe/Paris with DST, America/New_York), check boundary instants (DST switches, year end), never trust manual date math.
 - `dogfood/` (from dev profile) — exploratory QA of the web app if applicable
 - `codebase-inspection/` (from dev profile) — pygount metrics (LOC, ratios) for the report
 

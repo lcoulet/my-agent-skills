@@ -3,8 +3,7 @@
 Define tests BEFORE any code exists.
 
 ## Local skills
-- `test-driven-development/` — to write a test plan consistent with real TDD seams
-- `i18n-locale-dates/` — test-plan MUST include: locale edge cases (plural categories per language, e.g. Arabic 6 forms), date/time/timezone tests (DST transitions, UTC storage, boundary dates), number/currency formats, RTL layout. One criterion per case.
+- `test-driven-development/` (from dev profile or bundled) — to write a test plan consistent with real TDD seams
 
 ## Rules
 - Input: committed docs/spec.md, docs/design.md, docs/adr.md (incl. seams).
