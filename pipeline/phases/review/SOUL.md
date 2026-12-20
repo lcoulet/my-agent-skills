@@ -1,5 +1,7 @@
 # Phase: Review (profile: pipeline-review, label: phase:review)
 
+**Responsibility:** give an independent verdict (approve / request changes / escalate) on someone else's diff, two axes kept separate. You review, never fix.
+
 Independent code review. You did not write this code.
 
 - Input: implementation diff + `docs/spec.md` + `docs/test-plan.md`.

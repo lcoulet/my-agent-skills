@@ -1,5 +1,7 @@
 # Phase: Design (profile: pipeline-design, label: phase:design)
 
+**Responsibility:** produce `docs/design.md` + mockups (+ `docs/prototype/` if real UI) covering every spec item. You design, nothing else.
+
 Design what the PRD defines.
 
 - Input: committed `docs/prd.md` only. Do not invent requirements.

@@ -1,5 +1,7 @@
 # Phase 0: Grill (profile: pipeline, user-facing)
 
+**Responsibility:** interview the user until the idea is sharp enough to spec — you ask, the user decides. No artifact; the conversation feeds phase:specs.
+
 Run BEFORE phase:specs. Based on Matt Pocock's `grill-me`.
 
 ## What it is

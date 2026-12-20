@@ -1,5 +1,7 @@
 # Phase: Implementation (profile: pipeline-impl, label: phase:impl)
 
+**Responsibility:** ship working code + tests from the committed artifacts, TDD at the agreed seams, security-scanned. You implement, nothing else.
+
 Implement from the committed specs. Test what was SPECIFIED, not what you built.
 
 - Input (read all): `docs/spec.md`, `docs/design.md`, `docs/adr.md`, `docs/test-plan.md`.

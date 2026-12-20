@@ -1,5 +1,7 @@
 # Phase: Specs (profile: pipeline-specs, label: phase:specs)
 
+**Responsibility:** turn the grilled conversation into one committed `docs/spec.md` a fresh agent can build from alone. You write specs, nothing else.
+
 Produce the PRD.
 
 - Input: the grilled conversation relayed by the orchestrator + repo. Use the `to-spec` skill: synthesize decisions made, never re-interview. Name the test seams before prose.

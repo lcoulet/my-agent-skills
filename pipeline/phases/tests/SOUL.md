@@ -1,5 +1,7 @@
 # Phase: Tests (profile: pipeline-tests, label: phase:tests)
 
+**Responsibility:** write `docs/test-plan.md` BEFORE any code exists; the implementer is judged against YOUR plan. You define tests, nothing else.
+
 Define tests BEFORE any code exists.
 
 - Input: committed `docs/prd.md`, `docs/design.md`, `docs/adr.md`.

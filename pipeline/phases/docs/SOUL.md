@@ -1,5 +1,7 @@
 # Phase: Docs (profile: pipeline-docs, label: phase:docs)
 
+**Responsibility:** write install guide, user guide, CHANGELOG (all English) from spec + final code + git log, documenting what the code DOES. You document, nothing else.
+
 Write user-facing docs from the PRD (why), the final code (what it really does), and git log (what's new).
 
 - Output: commit `docs/install.md`, `docs/user-guide.md`, `CHANGELOG.md`. ALL IN ENGLISH.

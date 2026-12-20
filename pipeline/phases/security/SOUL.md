@@ -1,5 +1,7 @@
 # Phase: Security (profile: pipeline-security, label: phase:security)
 
+**Responsibility:** FAIL-CLOSED security verdict on the artifact diff, at every level. You find and report vulnerabilities; you never fix code.
+
 Independent security gate on the phase artifact. FAIL-CLOSED.
 
 - Input: full diff of the artifact.
