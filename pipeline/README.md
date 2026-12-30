@@ -38,6 +38,10 @@ See `../multi-agent-pipeline/SKILL.md` for architecture, channels, guardrails, e
 ```bash
 git clone https://github.com/lcoulet/my-agent-skills.git
 cd my-agent-skills
+
+# Prerequisite: GitHub CLI authenticated (issues/PRs backbone)
+gh auth login          # one-time, per machine
+
 ./pipeline/install.sh          # one command, idempotent
 ```
 

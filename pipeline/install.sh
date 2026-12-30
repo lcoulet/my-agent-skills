@@ -6,6 +6,17 @@ set -euo pipefail
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"   # my-agent-skills root
 PROFILES_DIR="${HERMES_HOME:-$HOME/.hermes}/profiles"
 
+# Prerequisite: gh CLI authenticated (used by orchestrator + phase profiles for issues/PRs)
+if ! command -v gh >/dev/null 2>&1; then
+  echo "ERROR: gh CLI not found. Install it, then run: gh auth login" >&2
+  exit 1
+fi
+if ! gh auth status >/dev/null 2>&1; then
+  echo "ERROR: gh not authenticated. Run: gh auth login" >&2
+  exit 1
+fi
+echo "==> gh CLI authenticated as: $(gh auth status 2>/dev/null | grep 'Logged in' | head -1)"
+
 PHASES=(arch tests impl review security qa docs)
 CRON_INTERVAL="${PIPELINE_CRON_INTERVAL:-every 15m}"   # override via env
 
