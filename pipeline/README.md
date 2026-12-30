@@ -22,9 +22,9 @@ See `../multi-agent-pipeline/SKILL.md` for architecture, channels, guardrails, e
 
 | # | Phase | Who runs it | Label | Artifact |
 |---|---|---|---|---|
-| 0 | grill | orchestrator, with you | — | sharpened idea (throwaway protos OK) |
-| 1 | specs | discussion: orchestrator + you; formalization: `pipeline-specs` | `phase:specs` | `docs/spec.md` |
-| 2 | design | discussion: orchestrator + you; formalization: `pipeline-design` | `phase:design` | `docs/design.md` + mockups + `docs/prototype/` |
+| 0 | grill | orchestrator, with you (`grill` skill) | — | sharpened idea (throwaway protos OK) |
+| 1 | specs | orchestrator + you (`specs` skill), then reviewer subagent | `phase:specs` only for formalization | `docs/spec.md` |
+| 2 | design | orchestrator + you (`design` skill), then reviewer subagent | `phase:design` only for formalization | `docs/design.md` + mockups + `docs/prototype/` |
 | 3 | arch | `pipeline-arch` (+ arch-review subagent, then YOU validate) | `phase:arch` | `docs/adr.md` + `docs/threat-model.md` |
 | 4 | tests | `pipeline-tests` | `phase:tests` | `docs/test-plan.md` |
 | 5 | impl | `pipeline-impl` (TDD + refactor mandatory) | `phase:impl` | code + tests + dev README |
@@ -46,7 +46,8 @@ cd my-agent-skills
 - `AGENTS.md` → profile root (read automatically by Hermes)
 - `skills/*` → profile `skills/` directory
 
-Profiles created: `pipeline`, `pipeline-{specs,design,arch,tests,impl,review,security,qa,docs}`.
+Profiles created: `pipeline` (with `grill`, `specs`, `design` skills embedded) +
+`pipeline-{arch,tests,impl,review,security,qa,docs}`.
 
 ## Per-profile cron (phase profiles only)
 

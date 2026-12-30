@@ -6,7 +6,7 @@ set -euo pipefail
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"   # my-agent-skills root
 PROFILES_DIR="${HERMES_HOME:-$HOME/.hermes}/profiles"
 
-PHASES=(specs design arch tests impl review security qa docs)
+PHASES=(arch tests impl review security qa docs)
 
 deploy() {  # $1 = profile name, $2 = source dir (SOUL.md, AGENTS.md, skills/)
   local name="$1" src="$2" dst="$PROFILES_DIR/$1"
@@ -30,7 +30,8 @@ done
 
 echo
 echo "Done. Next steps:"
-echo "  1. Create one Bot Mode room per phase (2-6 members: phase bot + subagents)."
+echo "  1. Create one Bot Mode room per EXECUTION phase (2-6 members: phase bot + subagents)."
 echo "  2. The global orchestrator posts with: /group send <room> <message> (never joins)."
-echo "  3. Add one cron per phase profile polling its label:"
+echo "  3. Add one cron per execution-phase profile polling its label:"
 echo "     gh issue list --label phase:<phase> --assignee @me --state open"
+echo "  Note: grill/specs/design need no profile — they are skills of the pipeline orchestrator."
