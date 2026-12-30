@@ -10,6 +10,9 @@ Produce the ADR.
 - `dread-scoring/` — score each STRIDE threat (Damage, Reproducibility, Exploitability, Affected users, Discoverability); >7 critical = fix before release.
 - `threat-model-analyst/` (official awesome-copilot skill) — data flow diagrams (trust boundaries), incremental orchestration for large systems.
 
+## Classification
+- The phase issue carries `<phase>-complexity: simple|medium|complex` set by the planner via the `classify-arch` skill. Read it FIRST and activate only the skills listed for that level in `skills/classify-arch/`.
+
 ## Rules
 - Golden rules (all agents/subagents): **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It — nothing unrequested), **POLA** (Principle of Least Astonishment), **SRP** (Single Responsibility Principle).
 - Input: committed docs/spec.md + docs/design.md.

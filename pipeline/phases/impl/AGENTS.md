@@ -9,6 +9,9 @@ Implement from committed specs. Test what was SPECIFIED, at the agreed seams —
 - `spike/` — throwaway experiment to validate an idea before building
 - `simplify-code/` — after green, parallel cleanup if needed
 
+## Classification
+- The phase issue carries `<phase>-complexity: simple|medium|complex` set by the planner via the `classify-impl` skill. Read it FIRST and activate only the skills listed for that level in `skills/classify-impl/`.
+
 ## Rules
 - Input (read all): docs/spec.md, docs/design.md, docs/adr.md, docs/test-plan.md.
 - Output: code on a branch + tests + dev README. One delegate_task = one fresh context = one task; worktrees (`hermes -w`) for parallel tickets.

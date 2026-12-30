@@ -12,6 +12,9 @@ Write user-facing docs from the spec (why), the final code (what it really does)
 - `humanizer/` (bundled) — strip AI-isms from user-facing text
 - `docx/`, `pdf/`, `powerpoint/` (bundled) — only if the deliverable requires Office formats
 
+## Classification
+- The phase issue carries `<phase>-complexity: simple|medium|complex` set by the planner via the `classify-docs` skill. Read it FIRST and activate only the skills listed for that level in `skills/classify-docs/`.
+
 ## Rules
 - Golden rules (all agents/subagents): **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It — nothing unrequested), **POLA** (Principle of Least Astonishment), **SRP** (Single Responsibility Principle).
 - Output: commit README (if needed), docs/install.md, docs/user-guide.md, CHANGELOG.md + release notes. ALL IN ENGLISH (repo convention).
