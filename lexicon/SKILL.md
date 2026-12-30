@@ -25,7 +25,7 @@ One canonical term per concept. No synonyms, no overloaded words.
 
 ## Rules
 - Update INLINE when a term is resolved during grilling — never batch.
-- When the user uses a fuzzy term, propose the canonical one: "You said 'créneau' — do you mean Slot or Reservation?"
+- When the user uses a fuzzy term, propose the canonical one: "You said 'booking' — do you mean Slot or Reservation?"
 - Cross-reference code identifiers and docs against the lexicon; surface contradictions, don't silently fix.
 - If a term changes meaning, keep a one-line "was:" note with the date. Never silently redefine.
 - Every PRD (phase:specs) must use lexicon terms only; unknown concepts get added to the lexicon first, then used.
