@@ -54,6 +54,17 @@ Subagents (fresh context each, never the same agent for two implementation/desig
 - Documentation is a pipeline phase at the end: install guide, user guide, release notes, generated from PRD + final code + git log by a fresh agent. Repo documentation is in English (standing convention).
 - User-facing rule: the user speaks ONLY to the global orchestrator. If a phase blocks on a decision, it escalates to the orchestrator, which asks the user. Never let a phase agent message the user directly.
 
+## Flow (implemented in `pipeline/`)
+
+1. **GRILL before PLAN**: the orchestrator grills the user first (skill `grill`), eliminating all unknowns; only then does a dedicated **planner subagent** cut the work into phases.
+2. **User-facing decision phases**: specs and design are discussed WITH the user by the orchestrator (skills `specs`, `design`), each challenged by a fresh reviewer subagent BEFORE being shown to the user. The user validates the architecture before impl starts.
+3. **Pipeline length by task type** (planner decides): complex feature = full pipeline; spec change = coherence review + full pipeline; trivial change = impl + qa only.
+4. **Per-phase complexity**: the planner runs a `classify-<phase>` subagent for each execution phase; each phase gets its own simple|medium|complex level (independent per phase) which selects exactly which local skills activate. Result posted on the phase issue as `<phase>-complexity: level`.
+5. The orchestrator triages incoming EXTERNAL issues with the `triage` skill (never on pipeline-generated tickets).
+6. Golden rules everywhere: KISS, YAGNI, POLA, SRP (SOLID in full for impl only).
+
+See `pipeline/README.md` for install (`install.sh`), crons, rooms, and per-phase skill inventories.
+
 ## Hermes mechanics
 
 See `references/hermes-mechanics.md` for the verified Bot Mode / gateway mechanics (room limits, `/group send`, durable logs, bot-to-bot DMs, spawning parallel agents) and their pitfalls.
