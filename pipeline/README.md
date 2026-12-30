@@ -59,7 +59,7 @@ The profile takes the issue, works, commits the artifact, comments the result, c
 ## Group rooms (Bot Mode) — one per phase
 
 Create one room per phase for INTRA-phase coordination only (2-6 member bots):
-`pipeline-specs`, `pipeline-design`, ..., `pipeline-docs`.
+`pipeline-arch`, `pipeline-tests`, ..., `pipeline-docs` (execution phases only).
 
 - The phase bot + its subagent bots are members. A bot belongs to ONE group only.
 - The global orchestrator is NEVER a resident member: it posts with
