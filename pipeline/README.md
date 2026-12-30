@@ -12,9 +12,9 @@ its local `skills/`.
 
 | Order | Phase | Label | Artifact produced |
 |---|---|---|---|
-| 0 | grill (user interview, throwaway protos allowed, nothing committed) | — | sharpened idea → feeds the specs issue |
-| 1 | specs | `phase:specs` | `docs/spec.md` |
-| 2 | design | `phase:design` | `docs/design.md` + mockups + `docs/prototype/` if real UI |
+| 0 | grill — RUN BY THE ORCHESTRATOR with the user (throwaway protos allowed) | — | sharpened idea → feeds specs |
+| 1 | specs — DISCUSSION with user by orchestrator, then `phase:specs` formalizes | `phase:specs` | `docs/spec.md` |
+| 2 | design — DISCUSSION with user by orchestrator, then `phase:design` formalizes | `phase:design` | `docs/design.md` + mockups + `docs/prototype/` if real UI |
 | 3 | architecture | `phase:arch` | `docs/adr.md` + `docs/threat-model.md` |
 | 4 | tests | `phase:tests` | `docs/test-plan.md` |
 | 5 | implementation | `phase:impl` | code + inline dev docs |

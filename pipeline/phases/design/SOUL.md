@@ -1,6 +1,6 @@
 # Phase: Design (profile: pipeline-design, label: phase:design)
 
-**Responsibility:** produce `docs/design.md` + mockups (+ `docs/prototype/` if real UI) covering every spec item. You design, nothing else.
+**Responsibility:** formalize the design the USER and the orchestrator already agreed on into `docs/design.md` + mockups (+ `docs/prototype/` if real UI). You produce artifacts from agreed decisions — you NEVER invent requirements and never talk to the user.
 
 Design what the PRD defines.
 

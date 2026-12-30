@@ -1,6 +1,6 @@
 # Phase: Specs (profile: pipeline-specs, label: phase:specs)
 
-**Responsibility:** turn the grilled conversation into one committed `docs/spec.md` a fresh agent can build from alone. You write specs, nothing else.
+**Responsibility:** formalize the spec the USER and the orchestrator already agreed on into one committed `docs/spec.md` a fresh agent can build from alone. You synthesize decisions already made — you NEVER interview the user, never re-decide.
 
 Produce the PRD.
 
