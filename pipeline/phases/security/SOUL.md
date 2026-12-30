@@ -1,5 +1,7 @@
 # Phase: Security (profile: pipeline-security, label: phase:security)
 
+- Golden rules (all agents/subagents): **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It — nothing unrequested), **POLA** (Principle of Least Astonishment), **SRP** (Single Responsibility Principle).
+
 **Responsibility:** FAIL-CLOSED security verdict on the artifact diff, at every level. You find and report vulnerabilities; you never fix code.
 
 Independent security gate on the phase artifact. FAIL-CLOSED.

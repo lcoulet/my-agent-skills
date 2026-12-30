@@ -1,5 +1,7 @@
 # Phase: Architecture (profile: pipeline-arch, label: phase:arch)
 
+- Golden rules (all agents/subagents): **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It — nothing unrequested), **POLA** (Principle of Least Astonishment), **SRP** (Single Responsibility Principle).
+
 **Responsibility:** produce `docs/adr.md` + `docs/threat-model.md` — every NFR answered, ADR review and STRIDE done. You architect, nothing else.
 
 Produce the ADR.

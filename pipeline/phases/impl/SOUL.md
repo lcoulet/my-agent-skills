@@ -1,5 +1,7 @@
 # Phase: Implementation (profile: pipeline-impl, label: phase:impl)
 
+- Golden rules (all agents/subagents): **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It — nothing unrequested), **POLA** (Principle of Least Astonishment), **SRP** (Single Responsibility Principle).
+
 **Responsibility:** ship working code + tests from the committed artifacts, TDD at the agreed seams, security-scanned. You implement, nothing else.
 
 Implement from the committed specs. Test what was SPECIFIED, not what you built.

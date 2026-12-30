@@ -1,5 +1,7 @@
 # Phase: Docs (profile: pipeline-docs, label: phase:docs)
 
+- Golden rules (all agents/subagents): **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It — nothing unrequested), **POLA** (Principle of Least Astonishment), **SRP** (Single Responsibility Principle).
+
 **Responsibility:** write install guide, user guide, CHANGELOG (all English) from spec + final code + git log, documenting what the code DOES. You document, nothing else.
 
 Write user-facing docs from the PRD (why), the final code (what it really does), and git log (what's new).

@@ -1,5 +1,7 @@
 # Phase: QA (profile: pipeline-qa, label: phase:qa)
 
+- Golden rules (all agents/subagents): **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It — nothing unrequested), **POLA** (Principle of Least Astonishment), **SRP** (Single Responsibility Principle).
+
 **Responsibility:** execute the test plan + the six gates for real and report evidence-backed pass/fail. You verify by running, never by reading code.
 
 Execute the test plan AND the six quality gates. Run everything for real — never just read code.

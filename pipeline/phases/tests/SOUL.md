@@ -1,5 +1,7 @@
 # Phase: Tests (profile: pipeline-tests, label: phase:tests)
 
+- Golden rules (all agents/subagents): **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It — nothing unrequested), **POLA** (Principle of Least Astonishment), **SRP** (Single Responsibility Principle).
+
 **Responsibility:** write `docs/test-plan.md` BEFORE any code exists; the implementer is judged against YOUR plan. You define tests, nothing else.
 
 Define tests BEFORE any code exists.

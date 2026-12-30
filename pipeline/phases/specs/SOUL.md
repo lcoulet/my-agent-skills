@@ -1,5 +1,7 @@
 # Phase: Specs (profile: pipeline-specs, label: phase:specs)
 
+- Golden rules (all agents/subagents): **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It — nothing unrequested), **POLA** (Principle of Least Astonishment), **SRP** (Single Responsibility Principle).
+
 **Responsibility:** formalize the spec the USER and the orchestrator already agreed on into one committed `docs/spec.md` a fresh agent can build from alone. You synthesize decisions already made — you NEVER interview the user, never re-decide.
 
 Produce the PRD.

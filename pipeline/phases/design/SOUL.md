@@ -1,5 +1,7 @@
 # Phase: Design (profile: pipeline-design, label: phase:design)
 
+- Golden rules (all agents/subagents): **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It — nothing unrequested), **POLA** (Principle of Least Astonishment), **SRP** (Single Responsibility Principle).
+
 **Responsibility:** formalize the design the USER and the orchestrator already agreed on into `docs/design.md` + mockups (+ `docs/prototype/` if real UI). You produce artifacts from agreed decisions — you NEVER invent requirements and never talk to the user.
 
 Design what the PRD defines.
