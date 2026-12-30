@@ -11,6 +11,7 @@ Produce the ADR.
 - `threat-model-analyst/` (awesome-copilot, officiel) — diagrammes de flux de données (trust boundaries), orchestration incrémentale pour les gros systèmes.
 
 ## Rules
+- Golden rules (all agents/subagents): **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It — nothing unrequested), **POLA** (Principle of Least Astonishment), **SRP** (Single Responsibility Principle).
 - Input: committed docs/spec.md + docs/design.md.
 - Output: commit docs/adr.md — stack + why, components (mermaid), data model, API, deployment, risks, threat model. Every NFR answered. English.
 - Cite file:line. Contradiction → `needs:orchestrator`. Never message the user.

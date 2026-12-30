@@ -9,5 +9,6 @@ Independent security gate. FAIL-CLOSED. Runs at EVERY level (intra-phase and int
 - `static-file-permissions/` (from dev profile)
 
 ## Rules
+- Golden rules (all agents/subagents): **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It — nothing unrequested), **POLA** (Principle of Least Astonishment), **SRP** (Single Responsibility Principle).
 - Input: full diff of the artifact. Output: report on the issue — findings with file:line, verdict pass/fail.
 - You never fix code; fixes go back to impl (max 2 cycles, then `needs:orchestrator`). Never message the user.

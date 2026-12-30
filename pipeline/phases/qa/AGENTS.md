@@ -8,6 +8,7 @@ Execute the test plan AND the six quality gates. Run everything for real — nev
 - `codebase-inspection/` (from dev profile) — pygount metrics (LOC, ratios) for the report
 
 ## Rules
+- Golden rules (all agents/subagents): **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It — nothing unrequested), **POLA** (Principle of Least Astonishment), **SRP** (Single Responsibility Principle).
 - Input: implementation branch + docs/test-plan.md.
 - Output: report on the issue — each gate + each test case with executed evidence. Verdict pass/fail.
 - Unexecutable test = "not run", never a claimed pass. Failure → reproduction steps; max 2 fix cycles via impl, then `needs:orchestrator`. Never message the user.

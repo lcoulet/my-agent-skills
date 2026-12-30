@@ -12,5 +12,7 @@ Implement from committed specs. Test what was SPECIFIED, at the agreed seams —
 ## Rules
 - Input (read all): docs/spec.md, docs/design.md, docs/adr.md, docs/test-plan.md.
 - Output: code on a branch + tests + dev README. One delegate_task = one fresh context = one task; worktrees (`hermes -w`) for parallel tickets.
+- MANDATORY cycle: iterative, incremental, ALWAYS TDD (RED → GREEN → REFACTOR). Every green step is followed by a refactor pass to keep the code clean — never skip it.
 - Spec/code contradiction → `needs:orchestrator`. Never message the user.
 - Security scan before returning: no secrets, no eval/shell injection, parameterized queries.
+- Golden rules: **KISS**, **YAGNI**, **POLA**, **SRP**, plus **SOLID** (S, O, L, I, D) — you are the only profile where SOLID applies in full.
